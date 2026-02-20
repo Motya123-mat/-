@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Слияние Стикеров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body oncontextmenu="return false;">
+
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <div id="game-container">
+        <div class="top-bar">
+            <div class="stat-box">
+                <span id="score-label">Score:</span> <span id="score-value">0</span>
+            </div>
+            <div class="stat-box money-box">
+                <span id="money-label">Money:</span> <span id="money-value">0</span>
+            </div>
+            <div class="controls-top">
+                <button id="lang-btn">🌐 RU</button>
+                <button id="menu-btn">🏠</button>
+            </div>
+        </div>
+
+        <div id="grid-container"></div>
+
+        <div class="powers-bar">
+            <button id="btn-hint" class="power-btn">
+                💡 <span id="txt-hint">Hint</span>
+                <div class="cost">100 💰</div>
+            </button>
+            <button id="btn-merge-all" class="power-btn purple">
+                🧲 <span id="txt-merge">All</span>
+                <div class="cost">850 💰</div>
+            </button>
+        </div>
+
+        <!-- Место для будущей рекламы РСЯ (можно вставить код баннера) -->
+        <div id="yandex_ads" style="text-align: center; margin: 5px 0;"></div>
+
+        <!-- Меню -->
+        <div id="main-menu" class="overlay">
+            <h1 id="game-title">Слияние Стикеров</h1>
+            <button id="btn-play" class="menu-btn big">▶ Играть</button>
+            <button id="btn-levels" class="menu-btn">📂 Уровни</button>
+            
+            <div class="ad-card">
+                <p id="ad-text">+500 монет</p>
+                <button id="btn-watch-ad" class="ad-btn">🎬 Получить</button>
+            </div>
+        </div>
+
+        <!-- Выбор уровня -->
+        <div id="level-menu" class="overlay hidden">
+            <h2 id="levels-title">Уровни</h2>
+            <div class="levels-grid"></div>
+            <button id="btn-back" class="menu-btn">⬅ Назад</button>
+        </div>
+
+        <!-- Конец игры -->
+        <div id="end-screen" class="overlay hidden">
+            <h2 id="end-title">Game Over</h2>
+            <p class="final-score">Score: <span id="final-score-val">0</span></p>
+            <button id="btn-restart" class="menu-btn big">🔄 Заново</button>
+            <button id="btn-home-end" class="menu-btn">🏠 Меню</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
